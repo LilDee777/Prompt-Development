@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="light scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Bank - Curated AI Collections</title>
+    
+    <!-- External Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    
+    <!-- Tailwind CSS Script -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body-md text-body-md bg-background text-on-background antialiased selection:bg-primary selection:text-on-primary">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 w-full bg-surface-container-lowest border-b border-outline-variant shadow-sm z-50 transition-all duration-300">
+        <div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="flex items-center gap-gutter">
+                <a href="#" class="font-display-lg text-display-lg font-bold text-on-surface">Prompt Bank</a>
+                <nav class="hidden md:flex items-center gap-gutter ml-8">
+                    <a href="#" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1">Photorealism</a>
+                    <a href="#" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Digital Art</a>
+                    <a href="#" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Architecture</a>
+                    <a href="#" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Portraits</a>
+                    <a href="#" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Landscapes</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="min-h-screen">
+        <!-- Hero Section -->
+        <section class="relative py-24 overflow-hidden bg-surface">
+            <div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+                <span class="font-label-md text-primary uppercase tracking-widest text-[12px]">Curation Vol. 04</span>
+                <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-sm tracking-tight mt-2">Master the Art of Prompting</h1>
+                <p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto mb-stack-md">
+                    Professional-grade AI image prompts for creators. Engineered for Midjourney, Stable Diffusion, and DALL-E 3.
+                </p>
+                <div class="flex justify-center gap-stack-sm">
+                    <button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md hover:opacity-90 transition-all flex items-center gap-2">
+                        Browse Collection <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                    <button class="bg-transparent border border-outline-variant text-on-background px-8 py-4 rounded-lg font-label-md hover:bg-surface-container-low transition-all">
+                        How it works
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Grid Section -->
+        <section class="bg-surface py-stack-lg border-t border-outline-variant">
+            <div class="max-w-container-max mx-auto px-margin-desktop">
+                <div class="flex justify-between items-end mb-stack-md">
+                    <div>
+                        <span class="font-label-md text-primary uppercase tracking-widest text-[12px]">Curated Collections</span>
+                        <h2 class="font-headline-md text-headline-md mt-2">Explore Categories</h2>
+                    </div>
+                    <a class="text-primary font-label-md hover:underline flex items-center gap-1" href="#">View all <span class="material-symbols-outlined">chevron_right</span></a>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-gutter">
+                    <!-- Photorealism -->
+                    <a class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant bg-white" href="#">
+                        <div class="absolute inset-0 scale-105 group-hover:scale-110 transition-transform duration-700">
+                            <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD09xVRP0tIE82he4hh7CroZbJ5YpeSn9Clkktpj2uitEg7yHMQvqCHKGJFbL2MSdYlI7P_3KxM20vmIlN6vQDZ1Jsz1EVwF4fTPjKy9LT3zQ7SExGIZ_e03lUB3iClJEnJxKMTwGoXcJCHB5gX_VY58CsZozs1LNRcJAChVzWJ6rBIcMcJ00NGbW0YUUybOBIs3DaxT958wt9RHJ1qU632nnjMwRvhjDufwnXGJOe4FtIUqx78Nw" alt="Photorealism Camera Lens">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4"><p class="text-white font-headline-sm text-[18px]">Photorealism</p></div>
+                    </a>
+                    <!-- Digital Art -->
+                    <a class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant bg-white" href="#">
+                        <div class="absolute inset-0 scale-105 group-hover:scale-110 transition-transform duration-700">
+                            <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLCJKtVFwlk7qc5QP5YripPwhy3vD0eBdChfADoI538meXEG2HLiVHFv67ePifIqMhnCBA1O1g5qex0ibkiJRyOybs5X6N9I3gl9EioCzZzZOBTb4FunwppRaaNGwlIBYcijzfZCM56zYJWj67raU91GT0VdBI0Z6rDurKczPI3CZbrXjLr3s9zJ9aPPGGhDR8YOeJJwg4uFL0tAXAphj5wGHA58b0nOWjZ3miGtjM--9RqmQBWw" alt="Digital Art Abstract">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4"><p class="text-white font-headline-sm text-[18px]">Digital Art</p></div>
+                    </a>
+                    <!-- Architecture -->
+                    <a class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant bg-white" href="#">
+                        <div class="absolute inset-0 scale-105 group-hover:scale-110 transition-transform duration-700">
+                            <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVQVPbIybPHT7sbjDey0A0H7GBRzPiMpn_lYKH-FIet6XgxDh0K5gTtAlyII6-IZWeXJvVuhaQjrB-9e_yzyZ3yYL9HMTOV87mpXWo2iJS_teHqDdQgkTZWgoeKKA35TGBjY-o_swqVOB1sA52alr8LbT-NS67ZDnLXw48Q7RejAcAwtuROlSaSz0abbdB0kDHxxHuob_vDXGwwh9hfKclhun6xisOZNkjdYzlG8EY6-PxjdR-Eg" alt="Architecture Concrete">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4"><p class="text-white font-headline-sm text-[18px]">Architecture</p></div>
+                    </a>
+                    <!-- Portraits -->
+                    <a class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant bg-white" href="#">
+                        <div class="absolute inset-0 scale-105 group-hover:scale-110 transition-transform duration-700">
+                            <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOm4Em5zcBnK2XVGrVp80Zzb1IuME35-u-5MOqgC-zt5ELuWAyObwRTY-TkmmSBgtq7qiQtHCYEyPHEWdbRQx7fgBpYE0ZaLxghQLMl46jbfk5P1kQRMwXGOR4IZK_Tuapmc5wwEV0Wbk4KcV7wIiKjb7g3v5AioojIcw9U20nZBC0E1cBtHJ_QZpN0R4ajl5tuspbj4bDG3TD6ekBy-Dh0KPGrp2IjjZGEwFCiMyWYroglAs-pw" alt="Portraits Cinematic">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4"><p class="text-white font-headline-sm text-[18px]">Portraits</p></div>
+                    </a>
+                    <!-- Landscapes -->
+                    <a class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-outline-variant bg-white" href="#">
+                        <div class="absolute inset-0 scale-105 group-hover:scale-110 transition-transform duration-700">
+                            <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwy5ISHkPKTAZSw3V3NQ7nb8osIb0r9V3FBAMshGIeh880KkMO5c1xizYIaQ40sNVVgRSgkRNd63-26yW2m0YF_P96JXC63jajBLWNGXLei-BUhWjfyPgL0HX9oIDEe4lQgweJTvOvTJj9Xt6CgE4XlYCyXScMifUoFFr3P4OPcGUW55k_Pxv7vIEWutr6IGOg7nc-dGI4z1pjTHIKG3rImYa625ESw40VBb8Mrt1Z7wYhYJx7MQ" alt="Landscapes Hills">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4"><p class="text-white font-headline-sm text-[18px]">Landscapes</p></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prompt Collection Cards -->
+        <section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-center mb-stack-lg">Interactive Asset Comparers</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <!-- Macro Raindrop Card (Slider Style 1) -->
+                <div class="bg-white border border-outline-variant rounded-lg overflow-hidden group hover:shadow-lg transition-all duration-300 flex flex-col">
+                    <div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-container cursor-ew-resize select-none comparison-slider" data-slider-id="macro-raindrop">
+                        <!-- After Image -->
+                        <div class="absolute inset-0 w-full h-full">
+                            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaLNGmCnjLP7tO2JooNjJSL2WnFjr737rzO20W5UYt6TmmnHzIljOo62mhNExFdDBXkHSXqghZOAnuCvz3kIKgxPBwl-lqLbOkYd8-HixTyLaHsCSl7VUN__xuLfQVBk2f4-fVORzVoCW257bX3jrx48EWDz-zr2BMUmLeUDaOzL02Ji4YZK7jGXOI_E93HdWuKBUDI6IKblsePuv8Pb7uhI-IEwRh8SIqf7-4b8V3YGNN6N7DTg" alt="Refined macro photograph of raindrop">
+                        </div>
+                        <!-- Before Image Overlay -->
+                        <div class="absolute inset-0 overflow-hidden comparison-overlay" style="width: 50%;">
+                            <img class="w-full h-full object-cover max-w-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKXLE6v-yWcdu321L7edDOXD_CKMOC1nbrBwX9gT25lPl5L6Z0nfsAbb2FqzwKUHwM48wbdVXxE6vbDeoKc68HjH275crgoVSGkeGBGkxzbSadC4WF3CnlwUHIhK4Ml8jgdDHeD8w6K7i-MzYKK9SrJK5a5QYvdKyRyy4s2quhFvTnxKh3rk0EQhJTMlcXG6qoBXHVqvmjNgzP8lga8IW7RBDAaQYA8CKNxf5UnoKB8mU6v2u01A" style="width: 200%;" alt="Initial low detail drop render">
+                        </div>
+                        <!-- Slider Handle -->
+                        <div class="absolute inset-y-0 left-1/2 w-0.5 bg-white slider-handle shadow-sm" style="left: 50%;">
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full border border-outline-variant flex items-center justify-center comparison-slider-handle shadow-sm">
+                                <span class="material-symbols-outlined text-on-surface text-sm">unfold_more</span>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none">Initial</div>
+                        <div class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none">Refined</div>
+                    </div>
+                    <div class="p-stack-md flex flex-col flex-grow gap-stack-sm">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-headline-sm text-headline-sm text-on-surface">Macro Raindrop</h3>
+                            <button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn copy-btn" data-clipboard-text="Extreme macro, 8k, photorealistic, raindrop on mossy leaf, cinematic lighting, f/2.8, depth of field, sharp details">
+                                <span class="material-symbols-outlined text-sm">content_copy</span>
+                                <span class="font-label-md text-label-md">Copy</span>
+                            </button>
+                        </div>
+                        <div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+                            <code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                                Extreme macro, 8k, photorealistic, raindrop on mossy leaf, cinematic lighting, f/2.8, depth of field, sharp details
+                            </code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brutalist Monolith Library (Slider Style 2) -->
+                <div class="group bg-surface-container-lowest border border-outline-variant hover:border-outline hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden">
+                    <div class="comparison-slider h-[400px] relative overflow-hidden" data-slider-id="brutalist-monolith">
+                        <div class="w-full h-full bg-cover bg-center absolute inset-0" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBBx6ltGUc4719vEnXlqhBlmS7Gyzd6EwXc078FkDUc_c88CsQCNDVF0RP1-V148qIFKTIC9u6rqhP7qTw90qFcRlT9WD461szGTWuYNWMiL4tBu1z7zp42DClV0n--0FyAEa4W_63UQ20K3jb3NlEyZIHi5H01qHmblp27yTQ_y8GVZ4MbWP8MZGBk4rvXKYbhX2F9ACQzJoJTlezCsBI7_pdY2sc-HbelM5ImOmIS48eZgpL6ew');" alt="Brutalist Concrete Library"></div>
+                        <div class="comparison-overlay w-1/2 absolute top-0 left-0 h-full overflow-hidden border-r-2 border-primary" style="width: 50%;">
+                            <div class="w-full h-full bg-cover bg-center grayscale" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYFETaSI2afJq2_7WZbxDNyqmdjvPq-1x00T0OiAq19SlrV0cHSwUfuwFwmRGXX_IdXxMsCi-7exxWD5QsECYFXdtJMSLkE8wGj6lyWhuCwYsglJbimsQnjGBL3aA23fcB9qqBsohxiJBoamuMqnDXkxTmTWXWax0jBKpk2BZAtVmhVjnVmRqiUfJIxIuXs94dc9P5URw6qsPsgENnaHWdMV_xBE0xz8Ip5HdG-vHudady44VyZQ');" alt="Grayscale Brutalist Library"></div>
+                        </div>
+                        <div class="slider-handle absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize z-10 flex items-center justify-center" style="left: 50%;">
+                            <span class="material-symbols-outlined text-on-surface bg-surface-container-lowest rounded-full p-1 shadow-lg rotate-90">unfold_more</span>
+                        </div>
+                    </div>
+                    <div class="p-stack-md flex flex-col gap-stack-sm">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-headline-sm text-headline-sm">Brutalist Monolith Library</h3>
+                            <button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn copy-btn" data-clipboard-text="Architectural photography, wide angle, a monumental brutalist library made of raw concrete, dramatic cantilevers, floor-to-ceiling glass, soft twilight lighting, cinematic fog, 8k resolution, minimalist landscape.">
+                                <span class="material-symbols-outlined text-sm">content_copy</span>
+                                <span class="font-label-md text-label-md">Copy</span>
+                            </button>
+                        </div>
+                        <div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+                            <code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                                Architectural photography, wide angle, a monumental brutalist library made of raw concrete, dramatic cantilevers, floor-to-ceiling glass
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="w-full py-stack-lg bg-surface-container-low border-t border-outline-variant mt-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-stack-md">
+            <div class="flex flex-col gap-2 text-center md:text-left">
+                <a href="#" class="font-headline-sm text-headline-sm font-black text-on-surface hover:text-primary transition-colors">Prompt Bank</a>
+                <p class="font-body-md text-body-md text-secondary">© 2026 Prompt Bank. Professional-grade assets for creators.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>

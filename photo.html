@@ -1,0 +1,313 @@
+<!-- Photorealism - Prompt Bank -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eceef0",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#d0e1fb",
+                    "primary-fixed-dim": "#bec6e0",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#45464d",
+                    "surface": "#f7f9fb",
+                    "surface-tint": "#565e74",
+                    "tertiary-fixed": "#fcdeb5",
+                    "surface-container-low": "#f2f4f6",
+                    "primary-container": "#131b2e",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2d3133",
+                    "on-surface": "#191c1e",
+                    "on-tertiary-container": "#98805d",
+                    "tertiary-container": "#271901",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary-fixed": "#0b1c30",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#131b2e",
+                    "background": "#f7f9fb",
+                    "tertiary": "#000000",
+                    "secondary": "#505f76",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "primary": "#000000",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-fixed": "#271901",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-secondary-container": "#54647a",
+                    "primary-fixed": "#dae2fd",
+                    "on-background": "#191c1e",
+                    "inverse-primary": "#bec6e0",
+                    "outline": "#76777d",
+                    "on-primary-container": "#7c839b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "48px",
+                    "stack-md": "24px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "12px",
+                    "base": "8px",
+                    "container-max": "1280px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Geist"],
+                    "display-lg-mobile": ["Geist"],
+                    "label-md": ["Geist"],
+                    "headline-sm": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "body-md": ["Inter"],
+                    "mono-sm": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                    "display-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                    "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                    "headline-sm": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                    "headline-md": ["30px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                    "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                    "mono-sm": ["13px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                    "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400" }]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full bg-surface-container-lowest border-b border-outline-variant shadow-sm z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-gutter">
+<a href="{{DATA:SCREEN:SCREEN_4}}" class="font-display-lg text-display-lg font-bold text-on-surface">Prompt Bank</a>
+<nav class="hidden md:flex items-center gap-gutter ml-8">
+    <a href="{{DATA:SCREEN:SCREEN_5}}" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1">Photorealism</a>
+    <a href="{{DATA:SCREEN:SCREEN_6}}" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Digital Art</a>
+    <a href="{{DATA:SCREEN:SCREEN_7}}" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Architecture</a>
+    <a href="{{DATA:SCREEN:SCREEN_2}}" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Portraits</a>
+    <a href="{{DATA:SCREEN:SCREEN_8}}" class="font-body-md text-body-md text-secondary hover:text-primary transition-colors">Landscapes</a>
+</nav>
+
+</div>
+
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-stack-lg">
+<!-- Hero Section -->
+<section class="mb-stack-lg">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-surface mb-stack-sm">Photorealistic Prompts</h1>
+
+</div>
+</section>
+<!-- Prompt Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-white border border-outline-variant rounded-lg overflow-hidden group card-hover transition-all flex flex-col">
+<div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-container cursor-ew-resize select-none" onmousemove="handleSlider(event, this)" ontouchmove="handleSlider(event, this)">
+<!-- After Image -->
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover" data-alt="A professional high-resolution macro photograph of a single raindrop balanced on a vibrant green leaf. The lighting is soft morning sunlight, creating a crystal-clear reflection within the droplet. Every vein of the leaf is visible with hyper-realistic detail. The background is a buttery smooth bokeh of a forest, maintaining a studio minimalist aesthetic with high contrast and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaLNGmCnjLP7tO2JooNjJSL2WnFjr737rzO20W5UYt6TmmnHzIljOo62mhNExFdDBXkHSXqghZOAnuCvz3kIKgxPBwl-lqLbOkYd8-HixTyLaHsCSl7VUN__xuLfQVBk2f4-fVORzVoCW257bX3jrx48EWDz-zr2BMUmLeUDaOzL02Ji4YZK7jGXOI_E93HdWuKBUDI6IKblsePuv8Pb7uhI-IEwRh8SIqf7-4b8V3YGNN6N7DTg">
+</div>
+<!-- Before Image Overlay -->
+<div class="absolute inset-0 overflow-hidden slider-overlay" style="width: 50%;">
+<img class="w-full h-full object-cover max-w-none" data-alt="A flat, low-detail digital render of a leaf with a drop of water. The colors are muted and the textures are simple, lacking depth and realistic lighting. This represents a basic initial prompt result without advanced photorealistic parameters. The composition is centered but lacks the professional polish of the final refined asset." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKXLE6v-yWcdu321L7edDOXD_CKMOC1nbrBwX9gT25lPl5L6Z0nfsAbb2FqzwKUHwM48wbdVXxE6vbDeoKc68HjH275crgoVSGkeGBGkxzbSadC4WF3CnlwUHIhK4Ml8jgdDHeD8w6K7i-MzYKK9SrJK5a5QYvdKyRyy4s2quhFvTnxKh3rk0EQhJTMlcXG6qoBXHVqvmjNgzP8lga8IW7RBDAaQYA8CKNxf5UnoKB8mU6v2u01A" style="width: 200%;">
+</div>
+<!-- Slider Handle -->
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white slider-handle shadow-sm" style="left: 50%;">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full border border-outline-variant flex items-center justify-center comparison-slider-handle shadow-sm">
+<span class="material-symbols-outlined text-on-surface text-sm">unfold_more</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Initial</div>
+<div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Refined</div>
+</div>
+<div class="p-stack-md flex flex-col flex-grow gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Macro Raindrop</h3>
+<button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn" onclick="copyPrompt(this, 'Extreme macro, 8k, photorealistic, raindrop on mossy leaf, cinematic lighting, f/2.8, depth of field, sharp details')">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+<code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                            Extreme macro, 8k, photorealistic, raindrop on mossy leaf, cinematic lighting, f/2.8, depth of field, sharp details
+                        </code>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white border border-outline-variant rounded-lg overflow-hidden group card-hover transition-all flex flex-col">
+<div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-container cursor-ew-resize select-none" onmousemove="handleSlider(event, this)" ontouchmove="handleSlider(event, this)">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover" data-alt="A hyper-realistic close-up portrait of an elderly man with deep, weathered wrinkles and striking blue eyes. The lighting is dramatic Chiaroscuro style, highlighting the texture of his skin and the white stubble on his chin. The background is a dark, moody studio set. The image has the clarity of a high-end Leica photograph, emphasizing every minute detail of the human face in a minimalist, powerful composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJkv1XbS525nmPC9ngDPid4wkW5L6EvI1Gc8V4H5C67SOznc1BufOZ32ayfg8UqQbeKIEsKq5jlA2FfrhxlYfLLo2B7kduHK20kJZP6-Qa9SweIMRC-ujf0fSEJMIxVRVZF4VS72CKhFzGQzOas_Vo8oqho0lM35SYjwXFoYb1ZarPinxiwrJdXy0VmQmmgquqh5H4f8RIrRr5HEm4zWTLP5MB16jmmvNFnT1vfqW-k7FW_b-sOA">
+</div>
+<div class="absolute inset-0 overflow-hidden slider-overlay" style="width: 50%;">
+<img class="w-full h-full object-cover max-w-none" data-alt="A blurry, poorly lit portrait of an older man. The features are smoothed over and lack realistic skin textures. The lighting is flat and the overall image quality resembles an early generation AI output with unnatural eyes and soft edges. It contrasts sharply with the high-fidelity refined version beside it." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBawAnONij9QRZl_n1C-8pOn1sZymiWt6qTiIPF8QQS81hu87xg46gTMCYU-LEZQSDWC6eQM_PWpSSzh7EW6Bv6UtLNt_HY-ekIDWFE1JQUmKb7jkUs0b1HeGNXZi0ZLv4qE7z3ptMjOIzHkT9ageZLhgNLk9YGrFlCoOVtfVXKD4jFB8AqBlFRRYHImq5FLkAvfKahU1UW2cEKvsEEZSe2c7deYRUwHN7kTG-hnP82OjvebaqScQ" style="width: 200%;">
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white slider-handle shadow-sm" style="left: 50%;">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full border border-outline-variant flex items-center justify-center comparison-slider-handle shadow-sm">
+<span class="material-symbols-outlined text-sm text-on-surface">unfold_more</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Initial</div>
+<div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Refined</div>
+</div>
+<div class="p-stack-md flex flex-col flex-grow gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Elderly Wisdom</h3>
+<button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn" onclick="copyPrompt(this, 'Portrait photography, elderly man, hyper-realistic skin texture, 85mm lens, sharp focus, Rembrandt lighting, deep contrast, 8k resolution')">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+<code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                            Portrait photography, elderly man, hyper-realistic skin texture, 85mm lens, sharp focus, Rembrandt lighting, deep contrast
+                        </code>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white border border-outline-variant rounded-lg overflow-hidden group card-hover transition-all flex flex-col">
+<div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-container cursor-ew-resize select-none" onmousemove="handleSlider(event, this)" ontouchmove="handleSlider(event, this)">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover" data-alt="A photorealistic architectural shot of a brutalist concrete building at dusk. The wet pavement reflects the cool blue hour sky and the warm amber glow of interior lights peering through large glass windows. The texture of the raw concrete is palpable, with subtle weathering and grain. The composition is precise and geometric, following architectural photography standards for a minimalist, high-end look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBKYLv4TxG5BUc56AZUkDE1Tbn16WsXU3PH_17UXAxDR7nXJuH9Z3BdLHZzJ7piPaDsrVUSkFiVowpHQrQ4bm0hqE546eanHE56vhCLAAmp20Jm7CVBcHawkB3x-M6igkNILMWKvC3RzObmTnYRYqHXQdzI6YBqgqpeKWT3g_OuacQe6jpbu2vsdZWY01sip58oyPE1axxYi_Zf3MZWqB3RYqROvdxrE57we83dIhqNGvzBoR-4Q">
+</div>
+<div class="absolute inset-0 overflow-hidden slider-overlay" style="width: 50%;">
+<img class="w-full h-full object-cover max-w-none" data-alt="A basic 3D model render of a concrete building. The lighting is uniform and artificial, and the textures look like flat gray planes rather than real material. There are no reflections or atmospheric depth. It shows the difference between a simple architectural draft and a professionally prompted photorealistic output." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFJ1_xjHjZko8SqCHOvzbwP3ZjrtSFdTXiajskX38nNHMM-KkH8Uoe-sbMG9bqm3cLypk0gvlG10-4hOHrQ9_Gcd-WJbpBV66MYBxJKpMhsnqxmE66IP_UJXqp_SOilHAlYK2nbtnBI_e9V4AJ4Fcqbdm5RAx6QyH1UnPpq0SpWZuTXQke2rqYY5k0MYSwK-wkbEZeISA4oHbR3oZ7fvAnV0dwxamY0JQ-jIUgi9_Y5Hm4gpHQLQ" style="width: 200%;">
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white slider-handle shadow-sm" style="left: 50%;">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full border border-outline-variant flex items-center justify-center comparison-slider-handle shadow-sm">
+<span class="material-symbols-outlined text-sm text-on-surface">unfold_more</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Initial</div>
+<div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Refined</div>
+</div>
+<div class="p-stack-md flex flex-col flex-grow gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Brutalist Dusk</h3>
+<button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn" onclick="copyPrompt(this, 'Architectural photography, brutalist concrete architecture, twilight, wet reflections, interior glow, wide angle, hyper-realistic texture, urban moody')">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+<code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                            Architectural photography, brutalist concrete architecture, twilight, wet reflections, interior glow, wide angle, hyper-realistic
+                        </code>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-white border border-outline-variant rounded-lg overflow-hidden group card-hover transition-all flex flex-col">
+<div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-container cursor-ew-resize select-none" onmousemove="handleSlider(event, this)" ontouchmove="handleSlider(event, this)">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover" data-alt="A crisp, photorealistic studio product shot of a high-end analog wristwatch with a leather strap. The watch is placed on a dark obsidian surface with subtle reflections. Hard lighting from the side creates dramatic highlights on the polished metal and reveals the fine grain of the leather. The glass of the watch face shows a faint, realistic purple anti-reflective coating. The entire scene feels ultra-premium and sharp." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaSoMxPiKIjOXNONO8YDKhSo5HjbaUBmpVc_QiIaspzTM3ycoi4iy1Wx1k21xGT9LxsUmykLsYdFYaSI7yAm3hnQz_xGhG6mw4PzACzJ_KlryFj04pwrsV5C-0_Su2tptkt_298VZ2Lk2CHm2Bs-vPAGfebIByPCBfKEa84uG8vX0XVqgNlKC6catmFkRC238Xl2LC2KbbVZ5qhTUbi0Pci5uWoveRxXShTsQaYgh-4X84ukg2dg">
+</div>
+<div class="absolute inset-0 overflow-hidden slider-overlay" style="width: 50%;">
+<img class="w-full h-full object-cover max-w-none" data-alt="A generic image of a watch on a white background. The metal looks like plastic, the strap has no texture, and the lighting is flat with no shadows. It is a standard clip-art style output that lacks any professional photography characteristics or high-end material simulation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5oTjBQ0szM1ePl0JB-KOT3R-Sza_QDqRmkFewPpUdfCrYaFT0M55lyp5HXfIoAAOvCPeIyXPqyyqTYrlAWuPmMBxkXFaNM5mJuRCfwIE1bGFN_67Y8cP2Scow2W_nvEMzPiSQDN_wPt-_z3PNpRRsdvTDi2Fb5CPUAlqp8LKKBXHH4UE59P3uAl1t72Ilw-EWLkFg2qcbFQb6zzNuQA4yeWfgTxgmgBUbCXvPNfuSIUFKZuF7xw" style="width: 200%;">
+</div>
+<div class="absolute inset-y-0 left-1/2 w-0.5 bg-white slider-handle shadow-sm" style="left: 50%;">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full border border-outline-variant flex items-center justify-center comparison-slider-handle shadow-sm">
+<span class="material-symbols-outlined text-sm text-on-surface">unfold_more</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Initial</div>
+<div class="absolute bottom-4 right-4 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-sm uppercase tracking-widest font-bold pointer-events-none bg-black/60">Refined</div>
+</div>
+<div class="p-stack-md flex flex-col flex-grow gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Timepiece Precision</h3>
+<button class="flex items-center gap-2 border border-outline-variant px-3 py-1.5 rounded-DEFAULT hover:border-tertiary transition-colors group/btn" onclick="copyPrompt(this, 'Product studio photography, luxury watch close up, leather grain, polished chrome, dramatic lighting, sharp focus, dark background, 8k, photorealistic')">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/50">
+<code class="font-mono-sm text-mono-sm text-on-surface-variant block leading-relaxed overflow-hidden text-ellipsis whitespace-nowrap">
+                            Product studio photography, luxury watch close up, leather grain, polished chrome, dramatic lighting, sharp focus, dark background
+                        </code>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-stack-md">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<a href="{{DATA:SCREEN:SCREEN_4}}" class="font-headline-sm text-headline-sm font-black text-on-surface hover:text-primary transition-colors">Prompt Bank</a>
+<p class="font-body-md text-body-md text-secondary">© 2026 Prompt Bank. Professional-grade assets for creators.</p>
+</div>
+
+</div>
+</footer>
+<script>
+        function handleSlider(e, container) {
+            const rect = container.getBoundingClientRect();
+            const x = (e.clientX || (e.touches && e.touches[0].clientX)) - rect.left;
+            const percentage = Math.max(0, Math.min(100, (x / rect.width) * 100));
+            
+            const overlay = container.querySelector('.slider-overlay');
+            const handle = container.querySelector('.slider-handle');
+            
+            overlay.style.width = `${percentage}%`;
+            handle.style.left = `${percentage}%`;
+        }
+
+        async function copyPrompt(btn, text) {
+            try {
+                await navigator.clipboard.writeText(text);
+                const originalContent = btn.innerHTML;
+                btn.innerHTML = `
+                    <span class="material-symbols-outlined text-sm text-indigo-500">check</span>
+                    <span class="font-label-md text-label-md text-indigo-500">Copied!</span>
+                `;
+                btn.classList.add('border-indigo-500');
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.classList.remove('border-indigo-500');
+                }, 2000);
+            } catch (err) {
+                console.error('Failed to copy: ', err);
+            }
+        }
+    </script>
+
+
+
+
+</body>
+</html>

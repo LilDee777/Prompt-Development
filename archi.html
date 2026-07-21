@@ -1,0 +1,333 @@
+<!-- Architecture - Prompt Bank -->
+<!DOCTYPE html><html lang="en">
+    <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eceef0",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#d0e1fb",
+                    "primary-fixed-dim": "#bec6e0",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#45464d",
+                    "surface": "#f7f9fb",
+                    "surface-tint": "#565e74",
+                    "tertiary-fixed": "#fcdeb5",
+                    "surface-container-low": "#f2f4f6",
+                    "primary-container": "#131b2e",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#2d3133",
+                    "on-surface": "#191c1e",
+                    "on-tertiary-container": "#98805d",
+                    "tertiary-container": "#271901",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary-fixed": "#0b1c30",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#131b2e",
+                    "background": "#f7f9fb",
+                    "tertiary": "#000000",
+                    "secondary": "#505f76",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "primary": "#000000",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-fixed": "#271901",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-secondary-container": "#54647a",
+                    "primary-fixed": "#dae2fd",
+                    "on-background": "#191c1e",
+                    "inverse-primary": "#bec6e0",
+                    "outline": "#76777d",
+                    "on-primary-container": "#7c839b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "48px",
+                    "stack-md": "24px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "12px",
+                    "base": "8px",
+                    "container-max": "1280px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Geist"],
+                    "display-lg-mobile": ["Geist"],
+                    "label-md": ["Geist"],
+                    "headline-sm": ["Geist"],
+                    "headline-md": ["Geist"],
+                    "body-md": ["Inter"],
+                    "mono-sm": ["Geist"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-md": ["30px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "mono-sm": ["13px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none z-50">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-gutter">
+<a href="{{DATA:SCREEN:SCREEN_4}}" class="font-display-lg text-display-lg font-bold text-on-surface dark:text-inverse-on-surface tracking-tighter">
+                    Prompt Bank
+                </a>
+<div class="hidden md:flex items-center gap-gutter ml-8">
+<a href="{{DATA:SCREEN:SCREEN_5}}" class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors">Photorealism</a>
+<a href="{{DATA:SCREEN:SCREEN_6}}" class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors">Digital Art</a>
+<a href="{{DATA:SCREEN:SCREEN_7}}" class="font-body-md text-body-md text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1">Architecture</a>
+<a href="{{DATA:SCREEN:SCREEN_2}}" class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors">Portraits</a>
+<a href="{{DATA:SCREEN:SCREEN_8}}" class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors">Landscapes</a>
+</div>
+</div>
+<div class="flex items-center gap-stack-md">
+
+
+</div>
+</nav>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative py-stack-lg px-margin-mobile md:px-margin-desktop bg-surface overflow-hidden">
+
+<div class="relative max-w-container-max mx-auto flex flex-col gap-stack-sm border-l-2 border-primary pl-gutter">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.2em]">Curation Vol. 04</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg max-w-3xl">Architectural Excellence</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Modern structures and interior design prompts designed for professional-grade architectural visualization and spatial exploration.
+                </p>
+</div>
+</section>
+<!-- Main Content: Architecture Prompts -->
+<section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg">
+<!-- Prompt Card 1: Brutalist Concrete -->
+<div class="group bg-surface-container-lowest border border-outline-variant hover:border-outline hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden">
+<div class="comparison-slider h-[400px] relative overflow-hidden" data-slider-id="1">
+<div class="w-full h-full bg-cover bg-center absolute inset-0" data-alt="A detailed wide shot of a futuristic brutalist concrete library at twilight. The structure features bold cantilevered slabs and massive glass walls. The lighting is low-key with warm orange light emanating from the interior, contrasting against the cool blue dusk of a minimalist landscape. The overall mood is powerful, authoritative, and architecturally precise in a high-end light-mode aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBBx6ltGUc4719vEnXlqhBlmS7Gyzd6EwXc078FkDUc_c88CsQCNDVF0RP1-V148qIFKTIC9u6rqhP7qTw90qFcRlT9WD461szGTWuYNWMiL4tBu1z7zp42DClV0n--0FyAEa4W_63UQ20K3jb3NlEyZIHi5H01qHmblp27yTQ_y8GVZ4MbWP8MZGBk4rvXKYbhX2F9ACQzJoJTlezCsBI7_pdY2sc-HbelM5ImOmIS48eZgpL6ew&quot;);"></div>
+<div class="comparison-overlay w-1/2 absolute top-0 left-0 h-full overflow-hidden border-r-2 border-primary" style="width: 50%;">
+<div class="w-full h-full bg-cover bg-center grayscale" data-alt="A grayscale version of a brutalist library showing the raw texture of the concrete. The sharp lines and heavy masses of the building are emphasized against a cloudy, atmospheric sky. The mood is solemn and focused on form and shadow, maintaining the minimalist studio aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAYFETaSI2afJq2_7WZbxDNyqmdjvPq-1x00T0OiAq19SlrV0cHSwUfuwFwmRGXX_IdXxMsCi-7exxWD5QsECYFXdtJMSLkE8wGj6lyWhuCwYsglJbimsQnjGBL3aA23fcB9qqBsohxiJBoamuMqnDXkxTmTWXWax0jBKpk2BZAtVmhVjnVmRqiUfJIxIuXs94dc9P5URw6qsPsgENnaHWdMV_xBE0xz8Ip5HdG-vHudady44VyZQ&quot;);"></div>
+</div>
+<div class="slider-handle absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize z-10 flex items-center justify-center" style="left: 50%;">
+<span class="material-symbols-outlined text-on-surface bg-surface-container-lowest rounded-full p-1 shadow-lg rotate-90">unfold_more</span>
+</div>
+</div>
+<div class="p-stack-md flex flex-col gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm">Brutalist Monolith Library</h3>
+<span class="font-label-md text-label-md px-2 py-1 bg-surface-container-high rounded">Exterior</span>
+</div>
+<div class="prompt-block">
+<pre class="bg-surface-container-low p-stack-sm rounded font-mono-sm text-mono-sm overflow-x-auto border border-outline-variant group-hover:border-outline transition-colors text-secondary">"Architectural photography, wide angle, a monumental brutalist library made of raw concrete, dramatic cantilevers, floor-to-ceiling glass, soft twilight lighting, cinematic fog, 8k resolution, minimalist landscape."
+                            </pre>
+<button class="absolute top-2 right-2 p-2 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-all rounded flex items-center gap-1 opacity-0 group-hover:opacity-100" onclick="copyPrompt(this)">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Prompt Card 2: Minimalist Interior -->
+<div class="group bg-surface-container-lowest border border-outline-variant hover:border-outline hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden">
+<div class="comparison-slider h-[400px] relative overflow-hidden" data-slider-id="2">
+<div class="w-full h-full bg-cover bg-center absolute inset-0" data-alt="A minimalist interior living space with a focus on natural materials. A large window overlooks a serene forest. The room features white plaster walls, a low-profile linen sofa, and a natural oak wood floor. The morning sun casts long, soft shadows across the space, creating a peaceful and high-end atmosphere consistent with professional architectural portfolios." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD_ColaXy7BgtnsdqosqZoRgzlyYKlG4_NqlYWv3cOVN3_QoHMnlwRio34Qhm1AVMc3sAsCtk7-myqnWmF4w8cASMQUpamRPGfFobDPnD5DwgdLJ9Z9ILnx8b_9Emv1zBGnXJekhS_aLHKu9KIbbmA52nXRGDSU92XZkMHDZaAwRlorSiThhq5eWHO9CZt6bczUdenN85aPTgfsyqV58Gt5KyW3c_O1DWdhcfUr6NgEjgGzuhIcng&quot;);"></div>
+<div class="comparison-overlay w-[40%] absolute top-0 left-0 h-full overflow-hidden border-r-2 border-primary" style="width: 40%;">
+<div class="w-full h-full bg-cover bg-center brightness-110 contrast-90" data-alt="The same minimalist interior but with a slightly overexposed, high-key lighting setup. The focus is on the brightness and purity of the space, highlighting the delicate textures of the linen and the grain of the oak wood. The mood is airy and ethereal, adhering to a clean studio minimalism style." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDrPB5FU32bHZ3TkX7YBnUIjAUe2eSnzNQO3vPzCR7LvqeqjRaCBrBqUhOuyYjwmiCICrpM54aQ3mIaZEDbu_oh476HAX2MzlVJNduQwHObg94p4ZUncb0Ip59fVP_l4G1SWJkvaI9gVtSFR_udC487K5fU-TCJxT08Y0W3iECdkLuZOEq6I3w6N7VMKGrQcmzZ3ZzWRmesZBJ1YZm2AcxNPsEHIe9w-B4z7YkvFiyeLyKh3oIfuQ&quot;);"></div>
+</div>
+<div class="slider-handle absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize z-10 flex items-center justify-center" style="left: 40%;">
+<span class="material-symbols-outlined text-on-surface bg-surface-container-lowest rounded-full p-1 shadow-lg rotate-90">unfold_more</span>
+</div>
+</div>
+<div class="p-stack-md flex flex-col gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm">Zen Sanctuary Living</h3>
+<span class="font-label-md text-label-md px-2 py-1 bg-surface-container-high rounded">Interior</span>
+</div>
+<div class="prompt-block">
+<pre class="bg-surface-container-low p-stack-sm rounded font-mono-sm text-mono-sm overflow-x-auto border border-outline-variant group-hover:border-outline transition-colors text-secondary">"Interior design, minimalist living room, soft natural morning light, white plaster textures, oak furniture, large panoramic window, forest view, high-end furniture, hyper-realistic, photorealistic."
+                            </pre>
+<button class="absolute top-2 right-2 p-2 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-all rounded flex items-center gap-1 opacity-0 group-hover:opacity-100" onclick="copyPrompt(this)">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Prompt Card 3: Parametric Pavilion -->
+<div class="group bg-surface-container-lowest border border-outline-variant hover:border-outline hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden">
+<div class="comparison-slider h-[400px] relative overflow-hidden" data-slider-id="3">
+<div class="w-full h-full bg-cover bg-center absolute inset-0" data-alt="A parametric wooden pavilion located in a lush botanical garden. The structure features fluid, organic curves created from thousands of individual timber slats. Bright afternoon sunlight filters through the gaps, creating intricate patterns of light and shadow on the ground. The architectural style is futuristic yet deeply connected to nature, set in a crisp light-mode aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDxoNqvUSRTsyA46XkfdiORY_59pydxqi7pUJB8LSFDMNlD63RI8HchXG7L0xRcqFywNSuCO6mtfnxNZadSZyxyNEeqntgo4iB4uZAkeFKdV4P1Px2eRaRyIlbu7lEfjk95i9e-L6KZzj7-WACYUg15lUfTVM2R8uiaGCoi79AVQuInlnSD7VztRQ4-jHn_TRRKneq-DwGflqbhnJCo6OaeW3qZCwXLN75Tbdm79pEANdK7NM92Zw&quot;);"></div>
+<div class="comparison-overlay w-[60%] absolute top-0 left-0 h-full overflow-hidden border-r-2 border-primary" style="width: 60%;">
+<div class="w-full h-full bg-cover bg-center sepia-[0.3]" data-alt="A warm, sepia-toned version of the parametric wooden pavilion, emphasizing the natural warmth of the timber materials. The intricate shadows are deeper, and the garden background is softly blurred to focus attention on the complex geometric form of the structure." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDi3GtMnqIxohlGci0ML6lP2MHoMDCJ_l0GFlU2UFL7rdXmgPwhMBjnb6vVuyrZV5S6M4l5o5kqN4g3OpXwuO9yE2ADo7V1ZInVbiE9VLCmn562y8GhCaX2SjizrcywszkL3WJChW9SIiHYAXC7E9oPtCgI4Ahflo2HRaMfiQ05fc0PmhNzGG6VpK5Gije7ZZAXQyuiF6oPrrAiw_dfQr354rTtZhbV5B7AtFQbodnqCkjKSHPacA&quot;);"></div>
+</div>
+<div class="slider-handle absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize z-10 flex items-center justify-center" style="left: 60%;">
+<span class="material-symbols-outlined text-on-surface bg-surface-container-lowest rounded-full p-1 shadow-lg rotate-90">unfold_more</span>
+</div>
+</div>
+<div class="p-stack-md flex flex-col gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm">Organic Timber Pavilion</h3>
+<span class="font-label-md text-label-md px-2 py-1 bg-surface-container-high rounded">Concept</span>
+</div>
+<div class="prompt-block">
+<pre class="bg-surface-container-low p-stack-sm rounded font-mono-sm text-mono-sm overflow-x-auto border border-outline-variant group-hover:border-outline transition-colors text-secondary">"Parametric architecture, Zaha Hadid style, curved timber pavilion, organic flow, sunlight through slats, botanical garden setting, intricate geometry, ultra-detailed, Unreal Engine 5 render."
+                            </pre>
+<button class="absolute top-2 right-2 p-2 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-all rounded flex items-center gap-1 opacity-0 group-hover:opacity-100" onclick="copyPrompt(this)">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Prompt Card 4: Modern Skyscraper -->
+<div class="group bg-surface-container-lowest border border-outline-variant hover:border-outline hover:shadow-lg transition-all duration-300 flex flex-col overflow-hidden">
+<div class="comparison-slider h-[400px] relative overflow-hidden" data-slider-id="4">
+<div class="w-full h-full bg-cover bg-center absolute inset-0" data-alt="A soaring glass and steel skyscraper in a dense metropolis. The building's surface is highly reflective, mirroring the surrounding city and a dramatic sunset sky. The perspective is from the ground looking up, emphasizing the verticality and power of the modern structure. The lighting is high-contrast with brilliant golden highlights and deep blue shadows." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAcMCqrnn3cvilWq-kLjSfXJqIP_wnHLhGef4t5UDHGBYl1jMQwHkhgSN8_tld2Q-w0eaSU0JZjFxGl7OgTLz9nHLEZ9Cah7nMXhlwTxDcQx_aFCYW6jASrxcODqmVVAAdKj9L9V3o2tAVUjnHUunyVi1fY1oIWRpqctKxkzU5plXffLVUTd8B7-C2S5ZFG8oHmbvjjSdA7B45L7W0CcKy-EAORv3_eV-Z_4paX4XPO5Hg5d7TUUQ&quot;);"></div>
+<div class="comparison-overlay w-[30%] absolute top-0 left-0 h-full overflow-hidden border-r-2 border-primary" style="width: 30%;">
+<div class="w-full h-full bg-cover bg-center saturate-150" data-alt="An ultra-vibrant version of the glass skyscraper at sunset. The reflections of the orange and pink sky are intensified, creating a striking visual contrast against the dark steel framework. The mood is energetic and optimistic, representing the pinnacle of urban architectural achievement." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDUF1r73-CNFQk4Pr1LsyRWPaQBIUDDzBSZGzv0U5Hm-AyijMj3ag0Pt2Roq-TVHrQB9PWw-SEW8TIXIrO6iBlBQJyAVMMKRV-L6UHNmqUzQzO5McdPk9r_8_Pz1egRH_MM0lUudTBRfv2pHovQLKQiC-sdtOqSub3r3duKuU47wvB9AUacTZJmyGttSgeoqpkmHh4dRQzdO00SLkV91WbtOEmcw_grus0LlZE43jqWZVET3fCIZg&quot;);"></div>
+</div>
+<div class="slider-handle absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize z-10 flex items-center justify-center" style="left: 30%;">
+<span class="material-symbols-outlined text-on-surface bg-surface-container-lowest rounded-full p-1 shadow-lg rotate-90">unfold_more</span>
+</div>
+</div>
+<div class="p-stack-md flex flex-col gap-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm">Crystalline Urban Spire</h3>
+<span class="font-label-md text-label-md px-2 py-1 bg-surface-container-high rounded">Urban</span>
+</div>
+<div class="prompt-block">
+<pre class="bg-surface-container-low p-stack-sm rounded font-mono-sm text-mono-sm overflow-x-auto border border-outline-variant group-hover:border-outline transition-colors text-secondary">"Modern skyscraper, high-rise office building, glass facade, steel structure, sunset reflections, low angle photography, metropolis, cinematic lighting, 8k, architectural render, crisp details."
+                            </pre>
+<button class="absolute top-2 right-2 p-2 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-all rounded flex items-center gap-1 opacity-0 group-hover:opacity-100" onclick="copyPrompt(this)">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+<span class="font-label-md text-label-md">Copy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-stack-md">
+<div class="flex flex-col gap-2">
+<a href="{{DATA:SCREEN:SCREEN_4}}" class="font-headline-sm text-headline-sm font-black text-on-surface">Prompt Bank</a>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant max-w-xs">
+                    © 2026 Prompt Bank. Professional-grade assets for creators.
+                </p>
+</div>
+
+</div>
+</footer>
+<script>
+        // Copy functionality
+        function copyPrompt(button) {
+            const pre = button.parentElement.querySelector('pre');
+            const text = pre.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const label = button.querySelector('.font-label-md');
+                const originalText = label.innerText;
+                const originalIcon = button.querySelector('.material-symbols-outlined').innerText;
+                
+                label.innerText = 'Copied!';
+                button.querySelector('.material-symbols-outlined').innerText = 'check';
+                button.classList.add('copy-success-state');
+                
+                setTimeout(() => {
+                    label.innerText = originalText;
+                    button.querySelector('.material-symbols-outlined').innerText = originalIcon;
+                    button.classList.remove('copy-success-state');
+                }, 2000);
+            });
+        }
+
+        // Comparison Slider Logic
+        document.querySelectorAll('.comparison-slider').forEach(slider => {
+            const handle = slider.querySelector('.slider-handle');
+            const overlay = slider.querySelector('.comparison-overlay');
+            let isResizing = false;
+
+            const updateSlider = (x) => {
+                const rect = slider.getBoundingClientRect();
+                let position = ((x - rect.left) / rect.width) * 100;
+                position = Math.max(0, Math.min(100, position));
+                handle.style.left = `${position}%`;
+                overlay.style.width = `${position}%`;
+            };
+
+            const handleMove = (e) => {
+                if (!isResizing) return;
+                const x = e.type === 'touchmove' ? e.touches[0].clientX : e.clientX;
+                updateSlider(x);
+            };
+
+            handle.addEventListener('mousedown', () => isResizing = true);
+            handle.addEventListener('touchstart', () => isResizing = true);
+            window.addEventListener('mouseup', () => isResizing = false);
+            window.addEventListener('touchend', () => isResizing = false);
+            window.addEventListener('mousemove', handleMove);
+            window.addEventListener('touchmove', handleMove);
+
+            // Click on slider to jump
+            slider.addEventListener('mousedown', (e) => {
+                if(e.target === handle) return;
+                isResizing = true;
+                updateSlider(e.clientX);
+            });
+        });
+
+        // Micro-interaction for hover effects on navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('mouseenter', () => {
+                if (!link.classList.contains('font-bold')) {
+                    link.style.transform = 'translateY(-1px)';
+                }
+            });
+            link.addEventListener('mouseleave', () => {
+                link.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+
+
+
+
+
+</body>
+</html>
